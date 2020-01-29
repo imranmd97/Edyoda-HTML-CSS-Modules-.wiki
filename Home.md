@@ -41,7 +41,7 @@ Syntax:
 HTML - Using links to connect  or navigate Webpages
 lets say we have a menu when someone clicks on the home button user should redirect to homepage 
 
-Bookmarking Using Links:
+## Bookmarking Using Links:
 HTML - Uniquely Identify HTML Element by using ID attribute
 The ID is used to give styles to elements and used to bookmark elements
 We use #and id and class we use. (dot) and class.
