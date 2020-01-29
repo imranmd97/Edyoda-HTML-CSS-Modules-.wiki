@@ -1,0 +1,44 @@
+# Welcome to the Edyoda-HTML-CSS-Modules- wiki!
+Topics:
+* Basic Formatting Html Elements
+* Block and Inline Elements
+* Styles Using CSS
+* Links
+* Connecting Webpages
+* Bookmarking using Links
+
+## Block and Inline:
+[Block and Inline](https://www.edyoda.com/course/1481?episode_id=1951)
+Every HTML element has a default display value which can be neither block or inline.
+The block element and starts in a new line take the entire width of the screen.
+The inline element doesn't start on a new line and only take the required line to cover the content.
+Example of a block element is div  <div> </div>.
+Div is used as a container for other Html elements if we have a heading and a paragraph we can wrap it in div.# ## 
+Example of an inline element is the span <span></span>
+span is used to have multiple elements in one line.
+
+## Styles Using CSS:
+[Styles using CSS](https://www.edyoda.com/course/1481?episode_id=1952)
+Style group of elements with the same group of styling:
+Html provides an attribute class for this purpose
+class is used to call function if we want the same styling to every element without typing for every element by adding the class attribute
+we need to write the class in element to call the class attribute
+syntax :
+        .classname {
+         style used 
+         }
+
+## Links:
+[Links](https://www.edyoda.com/course/1481?episode_id=1948)
+Html links 
+Add hyperlinks to a page
+Link could be a text image or other Html element
+Syntax:
+       <a> href= "https://www.cricbuzz.com/"> cricbuzz</a> 
+
+## Connecting Webpages:
+[Webpages Redirecting](https://www.edyoda.com/course/1481?episode_id=1949)
+HTML - Using links to connect  or navigate Webpages
+lets say we have a menu when someone clicks on the home button user should redirect to homepage 
+
+
