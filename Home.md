@@ -47,7 +47,10 @@ lets say we have a menu when someone clicks on the home button user should redir
 ## Bookmarking Using Links:
 HTML - Uniquely Identify HTML Element by using ID attribute
 The ID is used to give styles to elements and used to bookmark elements
-We use #and id and class we use. (dot) and class.
+We use # for id and class we use. (dot) and class.
 Bookmarking element means when user click the home section it redirects to the home section
+No two HTML elements in a webpage should have the same "id".
+
+[Font Weight Property in CSS](https://www.w3schools.com/cssref/pr_font_weight.asp)
 
 
