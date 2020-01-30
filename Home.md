@@ -6,6 +6,8 @@ Topics:
 * Links
 * Connecting Webpages
 * Bookmarking using Links
+* Shadows
+* Borders
 
 ## Block and Inline:
 [Block and Inline](https://www.edyoda.com/course/1481?episode_id=1951)
@@ -52,5 +54,41 @@ Bookmarking element means when user click the home section it redirects to the h
 No two HTML elements in a webpage should have the same "id".
 
 [Font Weight Property in CSS](https://www.w3schools.com/cssref/pr_font_weight.asp)
+
+## Shadows
+[Add Shadows](https://www.w3schools.com/css/css3_shadows.asp)
+How to add shadows 
+CSS provides with two options one for text and for all other Html elements
+The CSS text-shadow property applies shadow to text.
+In its simplest use, you only specify the horizontal shadow (2px) and the vertical shadow (2px):
+CSS box-shadow Property
+The CSS box-shadow property applies shadow to elements.
+In its simplest use, you only specify the horizontal shadow and the vertical shadow:
+
+## Borders 
+[CSS Border Properties](https://www.w3schools.com/css/css_border.asp)
+The CSS border properties allow you to specify the style, width, and color of an element's border.
+CSS Border Style
+The border-style property specifies what kind of border to display.
+The border-style property can have from one to four values (for the top border, right border, bottom border, and the left border).
+CSS Border Width
+The border-width property specifies the width of the four borders.
+
+The width can be set as a specific size (in px, pt, cm, em, etc) or by using one of the three pre-defined values: thin, medium, or thick.
+
+The border-width property can have from one to four values (for the top border, right border, bottom border, and the left border).
+
+CSS Border Color
+The border-color property is used to set the color of the four borders.
+
+The color can be set by:
+
+name - specify a color name, like "red"
+Hex - specify a hex value, like "#ff0000"
+RGB - specify a RGB value, like "RGB(255,0,0)"
+transparent
+The border-color property can have from one to four values (for the top border, right border, bottom border, and the left border). 
+
+If border-color is not set, it inherits the color of the element.
 
 
