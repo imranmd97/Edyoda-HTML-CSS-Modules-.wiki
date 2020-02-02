@@ -129,8 +129,8 @@ To make a cell span more than one row, use the rowspan attribute:
 HTML Table - Adding a Caption
 To add a caption to a table, use the caption tag:
 
-## Semantic Tags - Details and Summary[HTML - New Semantic Elements: <details> and <summary>]
-[HTML <details> Tag](w3schools.com/tags/tag_details.asp)
+## Semantic Tags - Details and Summary[HTML - New Semantic Elements: details and summary]
+[HTML details Tag](w3schools.com/tags/tag_details.asp)
 The detail tag can be used to create an interactive vision that the user can open and close by clicking on it. the content of detail element is hidden by default and summary is visible
 the summary tag defines a visible heading for the details element
 a user can click on the summary to show high mode content
@@ -160,7 +160,6 @@ The input element is the most important form element.
 The input element can be displayed in several ways, depending on the type attribute.
 
 Here are some examples:
-
 Type	Description
 input type="text"	Defines a one-line text input field
 input type="radio"	Defines a radio button (for selecting one of many choices)
@@ -170,12 +169,12 @@ To add an input field we use the input tag. Input element doesn't need a closing
 Type attribute tells which type of input field it is
 the input tag requires another attribute called name.
 * Example:
- ` <form>
-  First name:<br>
-  <input type="text" name="firstname"><br>
-  Last name:<br>
-  <input type="text" name="lastname">
-</form> `
+         `<form>
+          First name:<br>
+          <input type="text" name="firstname"><br>
+          Last name:<br>
+          <input type="text" name="lastname">
+          </form> `
 * HTML - Adding Styles to Forms:
 
 
