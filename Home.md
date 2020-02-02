@@ -8,7 +8,10 @@ Topics:
 * Bookmarking using Links
 * Shadows
 * Borders
-
+* Semantic Tags - Details and Summary
+* Forms
+* 
+* 
 ## Block and Inline:
 [Block and Inline](https://www.edyoda.com/course/1481?episode_id=1951)
 Every HTML element has a default display value which can be neither block or inline.
@@ -90,5 +93,66 @@ transparent
 The border-color property can have from one to four values (for the top border, right border, bottom border, and the left border). 
 
 If border-color is not set, it inherits the color of the element.
+
+## Semantic Tags - Details and Summary[HTML - New Semantic Elements: <details> and <summary>](HTML - New Semantic Elements: <details> and <summary>)
+[HTML <details> Tag](w3schools.com/tags/tag_details.asp)
+The detail tag can be used to create an interactive vision that the user can open and close by clicking on it. the content of detail element is hidden by default and summary is visible
+the summary tag defines a visible heading for the details element
+a user can click on the summary to show high mode content
+the detail tag should have a summary tag as the first child
+Definition and Usage
+The <details> tag specifies additional details that the user can view or hide on demand.
+
+The <details> tag can be used to create an interactive widget that the user can open and close. Any sort of content can be put inside the <details> tag.
+
+The content of a details element should not be visible unless the open attribute is set.
+* Example: 
+`<details>
+  <summary>Copyright 1999-2018.</summary>
+  <p> - by Refsnes Data. All Rights Reserved.</p>
+  <p>All content and graphics on this web site are the property of the company Refsnes Data.</p>
+</details>`
+
+## Forms
+[HTML Forms](https://www.w3schools.com/html/html_forms.asp)
+Create a basic HTML Form
+The HTML form element defines a form that is used to collect user input:
+An HTML form contains form elements.
+
+Form elements are different types of input elements, like text fields, checkboxes, radio buttons, submit buttons and more.
+The input element is the most important form element.
+
+The input element can be displayed in several ways, depending on the type attribute.
+
+Here are some examples:
+
+Type	Description
+input type="text"	Defines a one-line text input field
+input type="radio"	Defines a radio button (for selecting one of many choices)
+input type="submit"	Defines a submit button (for submitting the form)
+To  create a form we use the form element
+To add an input field we use the input tag. Input element doesn't need a closing tag, the input tag requires a type attribute
+Type attribute tells which type of input field it is
+the input tag requires another attribute called name.
+* Example:
+`<form>
+  First name:<br>
+  <input type="text" name="firstname"><br>
+  Last name:<br>
+  <input type="text" name="lastname">
+</form>`
+* HTML - Adding Styles to Forms:
+
+
+
+
+
+
+
+
+
+
+
+
 
 
