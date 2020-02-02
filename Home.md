@@ -127,26 +127,26 @@ To make a cell span more than one column, use the colspan attribute:
 HTML Table - Cells that Span Many Rows
 To make a cell span more than one row, use the rowspan attribute:
 HTML Table - Adding a Caption
-To add a caption to a table, use the <caption> tag:
+To add a caption to a table, use the caption tag:
 
-## Semantic Tags - Details and Summary[HTML - New Semantic Elements: <details> and <summary>](HTML - New Semantic Elements: <details> and <summary>)
+## Semantic Tags - Details and Summary[HTML - New Semantic Elements: <details> and <summary>]
 [HTML <details> Tag](w3schools.com/tags/tag_details.asp)
 The detail tag can be used to create an interactive vision that the user can open and close by clicking on it. the content of detail element is hidden by default and summary is visible
 the summary tag defines a visible heading for the details element
 a user can click on the summary to show high mode content
 the detail tag should have a summary tag as the first child
 Definition and Usage
-The <details> tag specifies additional details that the user can view or hide on demand.
+The details tag specifies additional details that the user can view or hide on demand.
 
-The <details> tag can be used to create an interactive widget that the user can open and close. Any sort of content can be put inside the <details> tag.
+The details tag can be used to create an interactive widget that the user can open and close. Any sort of content can be put inside the details tag.
 
 The content of a details element should not be visible unless the open attribute is set.
 * Example: 
-`<details>
-  <summary>Copyright 1999-2018.</summary>
-  <p> - by Refsnes Data. All Rights Reserved.</p>
-  <p>All content and graphics on this web site are the property of the company Refsnes Data.</p>
-</details>`
+         `<details>
+          <summary>Copyright 1999-2018.</summary>
+          <p> - by Refsnes Data. All Rights Reserved.</p>
+          <p>All content and graphics on this web site are the property of the company Refsnes Data.</p>
+           </details>`
 
 ## Forms
 [HTML Forms](https://www.w3schools.com/html/html_forms.asp)
