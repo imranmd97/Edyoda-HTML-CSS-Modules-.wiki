@@ -8,6 +8,8 @@ Topics:
 * Bookmarking using Links
 * Shadows
 * Borders
+* Tables
+* Rowspan and Colspan
 * Semantic Tags - Details and Summary
 * Forms
 * 
@@ -94,6 +96,39 @@ The border-color property can have from one to four values (for the top border, 
 
 If border-color is not set, it inherits the color of the element.
 
+## Tables
+[HTML Tables](https://www.w3schools.com/html/html_tables.asp)
+[To Create a Table](https://www.edyoda.com/course/1481?episode_id=2087)
+To add Html table in an Html page
+an Html table define with a table tag
+each table row is defined with a table row tr tag
+A table header is defined with the th tag. By default, table headings are bold and centered. A table data/cell is defined with the td tag.
+HTML Table - Adding a Border
+If you do not specify a border for the table, it will be displayed without borders.
+HTML Table - Collapsed Borders
+If you want the borders to collapse into one border, add the CSS border-collapse property:
+A border is set using the CSS border property:
+HTML Table - Adding Cell Padding
+Cell padding specifies the space between the cell content and its borders.
+
+If you do not specify a padding, the table cells will be displayed without padding.
+
+To set the padding, use the CSS padding property:
+HTML Table - Left-align Headings
+By default, table headings are bold and centered.
+
+To left-align the table headings, use the CSS text-align property:
+HTML Table - Adding Border Spacing
+Border spacing specifies the space between the cells.
+
+To set the border-spacing for a table, use the CSS border-spacing property:
+HTML Table - Cells that Span Many Columns
+To make a cell span more than one column, use the colspan attribute:
+HTML Table - Cells that Span Many Rows
+To make a cell span more than one row, use the rowspan attribute:
+HTML Table - Adding a Caption
+To add a caption to a table, use the <caption> tag:
+
 ## Semantic Tags - Details and Summary[HTML - New Semantic Elements: <details> and <summary>](HTML - New Semantic Elements: <details> and <summary>)
 [HTML <details> Tag](w3schools.com/tags/tag_details.asp)
 The detail tag can be used to create an interactive vision that the user can open and close by clicking on it. the content of detail element is hidden by default and summary is visible
@@ -135,12 +170,12 @@ To add an input field we use the input tag. Input element doesn't need a closing
 Type attribute tells which type of input field it is
 the input tag requires another attribute called name.
 * Example:
-`<form>
+ ` <form>
   First name:<br>
   <input type="text" name="firstname"><br>
   Last name:<br>
   <input type="text" name="lastname">
-</form>`
+</form> `
 * HTML - Adding Styles to Forms:
 
 
